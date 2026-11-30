@@ -240,6 +240,9 @@ Source: events.json. Presence is not task success. Existing SDK provenance/ident
 | appForegroundEnded | App Foreground Ended | foreground_seconds, capturing_seconds | active | app-foreground-time |
 | batteryReadingHidden | Battery Reading Hidden | reason | active | battery-reading-hidden |
 | conversationManualEnd | Conversation Manual End | result, response_ms | active | mobile-conversation-manual-end |
+| pendantStopQuestionShown | Pendant Stop Question Shown | none | active | pendant-stop-question |
+| pendantStopQuestionAnswered | Pendant Stop Question Answered | reason, days_without_connection, note_provided, plan | active | pendant-stop-question |
+| pendantStopQuestionDismissed | Pendant Stop Question Dismissed | none | active | pendant-stop-question |
 
 ## App Review Opportunity decisions
 
